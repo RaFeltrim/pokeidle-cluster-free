@@ -7,7 +7,8 @@
     "start": "node src/cluster_manager.js",
     "status": "node src/analyzer.js",
     "streamer": "node src/streamer.js",
-    "hub": "node src/webhook_hub.js"
+    "hub": "node src/webhook_hub.js",
+    "test": "node --test test/smoke.test.js"
   },
   "keywords": [
     "pokeidle",

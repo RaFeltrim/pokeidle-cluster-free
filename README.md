@@ -5,6 +5,7 @@
 [![WPF GUI](https://img.shields.io/badge/GUI-Native%20WPF%20Tray-purple.svg)]()
 [![CDP Protocol](https://img.shields.io/badge/Automation-Chrome%20DevTools%20Protocol-orange.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![CI](https://github.com/RaFeltrim/pokeidle-cluster-free/actions/workflows/ci.yml/badge.svg)](https://github.com/RaFeltrim/pokeidle-cluster-free/actions/workflows/ci.yml)
 
 > **Boilerplate Open-Source** de automação resiliente e monitoramento em tempo real para o MMO [Pokéidle.io](https://pokeidle.io/app), projetado com arquitetura **Browser-in-the-Loop** (CDP), isolamento multi-perfis de contas, HUD nativa em Windows WPF com bandeja do sistema (System Tray) e conformidade estrita aos Termos de Serviço do jogo.
 

@@ -187,7 +187,7 @@ async function queryAcc(session, isAcc1) {
   const trainerXpMax = trainerMatch ? parseNumber(trainerMatch[4]) : 1000;
   const coins = trainerMatch ? parseNumber(trainerMatch[5]) : 0;
 
-  const pokeMatch = fullText.match(/([A-Z][a-z]+(?:\\s+[A-Z][a-z]+)?)\\s+Nv\\s+(\\d+)\\s+(?:[A-Z\\s\\/]+)?poder\\s+(\\d+)\\s+(P\\d+)\\s+IV\\s+(\\d+)\\s+Q\\s+([\\d,.]+)\\s+N\\s+([\\d,.]+)\\s+(\\d+)\\s*\\/\\s*(\\d+)\\s+([\\d.]+)\\s*\\/\\s*([\\d.]+)\\s*xp/i);
+  const pokeMatch = fullText.match(/([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)\s+Nv\s+(\d+)\s+(?:[A-Z\s\/]+)?poder\s+(\d+)\s+(P\d+)\s+IV\s+(\d+)\s+Q\s+([\d,.]+)\s+N\s+([\d,.]+)\s+(\d+)\s*\/\s*(\d+)\s+([\d.]+)\s*\/\s*([\d.]+)\s*xp/i);
 
   const species = pokeMatch ? pokeMatch[1] : (isAcc1 ? 'Charmander' : 'Bulbasaur');
   const pokeLevel = pokeMatch ? parseInt(pokeMatch[2], 10) : 1;
